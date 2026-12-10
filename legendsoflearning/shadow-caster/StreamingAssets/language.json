@@ -1,0 +1,20 @@
+{
+  "en": {
+    "Main Menu Title": "Shadow Caster",
+    "Play Button": "Play",
+    "Sun Label": "Sun",
+    "Moon Label": "Moon",
+    "Earth Label": "Earth",
+    "Cancel": "Cancel",
+    "Master Volume": "Master Volume",
+    "Music Volume": "Music Volume",
+    "On": "On",
+    "Off": "Off",
+    "Settings Title": "Settings",
+    "Save": "Save",
+    "Sfx Volume": "SFX Volume",
+    "Show Object Labels": "Show Object Labels",
+    "Show Orbit Paths": "Show Orbit Paths",
+    "TTS": "Text to Speech"
+  }
+}
